@@ -6,6 +6,46 @@ http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-V1SIKl7siyXVKDMd70BdXg/ts
 http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-SDeUREcN2kxYj6LFSeEtMk/ts
 #EXTINF:-1 xui-id="365" tvg-id="" tvg-name="SOMOY TV HD" tvg-logo="https://i.postimg.cc/JzfXkfgw/Somoy-TV.jpg" group-title="BD | News",SOMOY TV HD
 http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-VcxEQkK37eOBvbuj0tFTf4/ts
+#EXTINF:-1 xui-id="105506" tvg-id="" tvg-name="INDEPENDENT" tvg-logo="https://i.postimg.cc/pX1z2hJk/Independent-TV.jpg" group-title="BD | News",INDEPENDENT
+http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-RBUUR0uISyIgJgQPxAgwTQ7bPVpDITNdeFxoJamkuWs/ts
+#EXTINF:-1 timeshift="2" xui-id="364" tvg-id="JALSHA" tvg-name="EKATTOR TV HD" tvg-logo="https://i.postimg.cc/jdjy0QNk/711664823117.jpg" group-title="BD | News",EKATTOR TV HD
+http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-UtT6ekdfYHzaOWLMkdVus0/ts
+#EXTINF:-1 xui-id="449" tvg-id="JALSHA" tvg-name="STAR JALSHA" tvg-logo="https://i.postimg.cc/MpCBQC4B/Star-Jalsha.jpg" group-title="IND | Kolkata",STAR JALSHA
+http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-R-LPtqlDwbiDuh-QbStu5Q/ts
+#EXTINF:-1 xui-id="450" tvg-id="JalshaMovies.in" tvg-name="JALSHA MOVIES SD*" tvg-logo="https://i.postimg.cc/zXPKJbF0/Jalsha-Movies.jpg" group-title="IND | Kolkata",JALSHA MOVIES SD*
+http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-fAi7lRedvQSFnOXXjxl3NI/ts
+#EXTINF:-1 timeshift="2" xui-id="451" tvg-id="ZEEBANGLA.in" tvg-name="ZEE BANGLA HD*" tvg-logo="https://i.postimg.cc/MG1Qbs2r/Zee-Bangla.jpg" group-title="IND | Kolkata",ZEE BANGLA HD*
+http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-Te75twFV0A9-y_qlDsEwlQ/ts
+#EXTINF:-1 xui-id="18982" tvg-id="ZeeBanglaCinema.in" tvg-name="ZEE BANGLA SONAR" tvg-logo="https://s3.aynaott.com/storage/1f25888b68626ed736acf35824905916" group-title="IND | Kolkata",ZEE BANGLA SONAR
+http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-bxfLPoKx4iLF-Dijt0fL-o/ts
+#EXTINF:-1 xui-id="453" tvg-id="COLORSBANGLA.in" tvg-name="COLORS BANGLA HD*" tvg-logo="https://i.postimg.cc/vHSfQgtm/Colors-Bangla.jpg" group-title="IND | Kolkata",COLORS BANGLA HD*
+http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-U4tR6AdO5IEaWekYBco-mI/ts
+#EXTINF:-1 xui-id="454" tvg-id="ColorsBanglaCinema.in" tvg-name="COLORS BANGLA CINEMA" tvg-logo="https://i.postimg.cc/ncwBHjGF/Color-Bangla-Cinema.jpg" group-title="IND | Kolkata",COLORS BANGLA CINEMA
+http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-YQIciX26RB0YF3CJdtKFuI/ts
+#EXTINF:-1 xui-id="94406" tvg-id="Enterr10Bangla.in" tvg-name="IN: ENTER 10 BANGLA" tvg-logo="https://i.postimg.cc/HsPXpc99/Enter-10-Bangla.png" group-title="IND | Kolkata",IN: ENTER 10 BANGLA
+http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-YaSN5PRSzGtNFdbNVGe5uU/ts
+#EXTINF:-1 xui-id="135879" tvg-id="SONYAATH.in" tvg-name="SONY AATH*" tvg-logo="https://i.postimg.cc/nhymDy5f/Sony-Aath.jpg" group-title="IND | Kolkata",SONY AATH*
+http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-R-DjnWdiiRezGb8muO1XP_paauQziDfwJASifMGqWrg/ts
+#EXTINF:-1 xui-id="7433" tvg-id="RuposhiBangla.in" tvg-name="RUPOSHI BANGLA" tvg-logo="https://i.postimg.cc/RZktHkYj/Ruposhi-bangla.png" group-title="IND | Kolkata",RUPOSHI BANGLA
+http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-W2kn76tYNOwEI9fDzsERCM/ts
+#EXTINF:-1 xui-id="2881" tvg-id="AakaashAath.in" tvg-name="AAKASH AATH" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlujCvoavxKjesmkkoiYHvTRs-0skEzrrXcsplbI3_KlV4ES7WBXIBzYY&s=10" group-title="IND | Kolkata",AAKASH AATH
+http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-UGPfSNyrn0kzXy0o1EJeZc/ts
+#EXTINF:-1 xui-id="460" tvg-id="SangeetBangla.in" tvg-name="SANGEET BANGLA" tvg-logo="https://yt3.googleusercontent.com/FGx9xqm5eU1DZXDk4ZDRQDK9fyhvZ2LR6gKXhZcJeFunvG9SwT8SB01SxbiD3GDL8MqMKxWXHQ=s900-c-k-c0x00ffffff-no-rj" group-title="IND | Kolkata",SANGEET BANGLA
+http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-XvCXjzJCyooVhfgqhJgpMM/ts
+#EXTINF:-1 xui-id="18817" tvg-id="" tvg-name="CHANNEL 24 HD" tvg-logo="https://i.postimg.cc/GhSGc8xr/Channel-24.jpg" group-title="BD | News",CHANNEL 24 HD
+http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-XpqxJOPRnMRpmBHZOO3njc/ts
+#EXTINF:-1 timeshift="1" xui-id="362" tvg-id="ATNEWS" tvg-name="ATN NEWS HD" tvg-logo="https://i.postimg.cc/c4JfyMwS/ATN-NEWS.png" group-title="BD | News",ATN NEWS HD
+http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-dJIvweT3qncS-UsQ0E_o8g/ts
+#EXTINF:-1 xui-id="16884" tvg-id="" tvg-name="NEWS 24 HD" tvg-logo="https://i.postimg.cc/Gm8Y9LXV/News-24.png" group-title="BD | News",NEWS 24 HD
+http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-aRSajUUqSiI2i9yUI0u8ck/ts
+#EXTINF:-1 timeshift="2" xui-id="16883" tvg-id="NTV1" tvg-name="DBC NEWS HD" tvg-logo="https://i.postimg.cc/9FNZWRYr/DBC-News.jpg" group-title="BD | News",DBC NEWS HD
+http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-fdvufX4gqLd_VXj6uymTpA/ts
+#EXTINF:-1 xui-id="175336" tvg-id="" tvg-name="STAR NEWS HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRi-UvYpGwLuiPpsU5mgjTyQcyCX3R5kuS4KVRUgMBQ&s=10" group-title="BD | News",STAR NEWS HD
+http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-QPELdoENDGWCzRpI6pmOuhcAWZPEJ066-kByE7Oywp0/ts
+#EXTINF:-1 xui-id="358" tvg-id="" tvg-name="BTV NEWS" tvg-logo="http://dvltv.cc:80/images/hzBbmMrmtIEGXqMnUe7kymzku8QrBronz_mr_APICjcZ_e_c96EVbZsK2Q2Ymq73.png" group-title="BD | News",BTV NEWS
+http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-fuzxfFce56mcHkiEtR2gYc/ts
+#EXTINF:-1 xui-id="179032" tvg-id="" tvg-name="CHANNEL 1 HD" tvg-logo="https://i.postimg.cc/J4hjVcZ0/Channel-1.png" group-title="BD | News",CHANNEL 1 HD
+http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-Q3O5e243YG6dLxM7wF1FZmb7X1qkgrjNDMBlgP7esdT/ts
 #EXTINF:-1 timeshift="1" xui-id="24589" tvg-id="ATNBANG" tvg-name="ATN BANGLA HD" tvg-logo="https://i.postimg.cc/kX5W3FKd/ATN-Bangla.png" group-title="BD | Bangla",ATN BANGLA HD
 http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-ZmOqt0ilpT0mkRDNIR5ffE/ts
 #EXTINF:-1 timeshift="2" xui-id="363" tvg-id="CHANI" tvg-name="CHANNEL I HD" tvg-logo="https://i.postimg.cc/4NFVJ7Qs/Channel-i.jpg" group-title="BD | Bangla",CHANNEL I HD
@@ -18,26 +58,6 @@ http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-eC12GmHw3EOuIuAgKUYtw4/ts
 http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-c-X1fgD-vteMwY_Uf6YT50/ts
 #EXTINF:-1 xui-id="384" tvg-id="" tvg-name="BOISHAKHAI TV HD" tvg-logo="https://i.postimg.cc/ZKq6tFpR/Boishakhi.jpg" group-title="BD | Bangla",BOISHAKHAI TV HD
 http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-fDSKeZ2egCo_mBG0CTiDAI/ts
-#EXTINF:-1 xui-id="105506" tvg-id="" tvg-name="INDEPENDENT" tvg-logo="https://i.postimg.cc/pX1z2hJk/Independent-TV.jpg" group-title="BD | News",INDEPENDENT
-http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-RBUUR0uISyIgJgQPxAgwTQ7bPVpDITNdeFxoJamkuWs/ts
-#EXTINF:-1 timeshift="2" xui-id="364" tvg-id="JALSHA" tvg-name="EKATTOR TV HD" tvg-logo="https://i.postimg.cc/jdjy0QNk/711664823117.jpg" group-title="BD | News",EKATTOR TV HD
-http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-UtT6ekdfYHzaOWLMkdVus0/ts
-#EXTINF:-1 xui-id="18817" tvg-id="" tvg-name="CHANNEL 24 HD" tvg-logo="https://i.postimg.cc/GhSGc8xr/Channel-24.jpg" group-title="BD | News",CHANNEL 24 HD
-http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-XpqxJOPRnMRpmBHZOO3njc/ts
-#EXTINF:-1 timeshift="1" xui-id="362" tvg-id="ATNEWS" tvg-name="ATN NEWS HD" tvg-logo="https://i.postimg.cc/c4JfyMwS/ATN-NEWS.png" group-title="BD | News",ATN NEWS HD
-http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-dJIvweT3qncS-UsQ0E_o8g/ts
-#EXTINF:-1 xui-id="16884" tvg-id="" tvg-name="NEWS 24 HD" tvg-logo="https://i.postimg.cc/Gm8Y9LXV/News-24.png" group-title="BD | News",NEWS 24 HD
-http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-aRSajUUqSiI2i9yUI0u8ck/ts
-#EXTINF:-1 timeshift="2" xui-id="16883" tvg-id="NTV1" tvg-name="DBC NEWS HD" tvg-logo="https://i.postimg.cc/9FNZWRYr/DBC-News.jpg" group-title="BD | News",DBC NEWS HD
-http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-fdvufX4gqLd_VXj6uymTpA/ts
-#EXTINF:-1 timeshift="2" xui-id="16883" tvg-id="NTV1" tvg-name="DBC NEWS HD" tvg-logo="https://i.postimg.cc/9FNZWRYr/DBC-News.jpg" group-title="BD CH (Admin Only)",DBC NEWS HD
-http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-fdvufX4gqLd_VXj6uymTpA/ts
-#EXTINF:-1 xui-id="175336" tvg-id="" tvg-name="STAR NEWS HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRi-UvYpGwLuiPpsU5mgjTyQcyCX3R5kuS4KVRUgMBQ&s=10" group-title="BD | News",STAR NEWS HD
-http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-QPELdoENDGWCzRpI6pmOuhcAWZPEJ066-kByE7Oywp0/ts
-#EXTINF:-1 xui-id="358" tvg-id="" tvg-name="BTV NEWS" tvg-logo="http://dvltv.cc:80/images/hzBbmMrmtIEGXqMnUe7kymzku8QrBronz_mr_APICjcZ_e_c96EVbZsK2Q2Ymq73.png" group-title="BD | News",BTV NEWS
-http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-fuzxfFce56mcHkiEtR2gYc/ts
-#EXTINF:-1 xui-id="179032" tvg-id="" tvg-name="CHANNEL 1 HD" tvg-logo="https://i.postimg.cc/J4hjVcZ0/Channel-1.png" group-title="BD | News",CHANNEL 1 HD
-http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-Q3O5e243YG6dLxM7wF1FZmb7X1qkgrjNDMBlgP7esdT/ts
 #EXTINF:-1 xui-id="368" tvg-id="" tvg-name="BANGLA VISION HD" tvg-logo="https://i.postimg.cc/CLKbTHk0/Banglavision.png" group-title="BD | Bangla",BANGLA VISION HD
 http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-QlPE4XWYRdCs0uoo9LRaPk/ts
 #EXTINF:-1 xui-id="16935" tvg-id="" tvg-name="MY TV HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqlr6wiKoQnLBtqz7muGnQ6ipFuu_csiXn12UBgiA_An_Zt9OM6MXpHW0&s=10" group-title="BD | Bangla",MY TV HD
@@ -88,30 +108,8 @@ http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-SWFbN5pgwLXLQwJYuj7-bI/ts
 http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-SKv-eJ4CwOym2GZwbfzG-lGkcqTUlCc8GlPxTOF_-Rp/ts
 #EXTINF:-1 xui-id="357" tvg-id="" tvg-name="BTV NATIONAL HD" tvg-logo="https://i.postimg.cc/285nRFh3/BTV.png" group-title="BD | Bangla",BTV NATIONAL HD
 http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-eX-JoFeNBf0w1ku3ROJZRU/ts
-#EXTINF:-1 xui-id="449" tvg-id="JALSHA" tvg-name="STAR JALSHA" tvg-logo="https://i.postimg.cc/MpCBQC4B/Star-Jalsha.jpg" group-title="IND | Kolkata",STAR JALSHA
-http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-R-LPtqlDwbiDuh-QbStu5Q/ts
-#EXTINF:-1 xui-id="450" tvg-id="JalshaMovies.in" tvg-name="JALSHA MOVIES SD*" tvg-logo="https://i.postimg.cc/zXPKJbF0/Jalsha-Movies.jpg" group-title="IND | Kolkata",JALSHA MOVIES SD*
-http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-fAi7lRedvQSFnOXXjxl3NI/ts
 #EXTINF:-1 xui-id="2329" tvg-id="ZeeBanglaHD.in" tvg-name="ZEE BANGLA" tvg-logo="https://i.postimg.cc/MG1Qbs2r/Zee-Bangla.jpg" group-title="IND | Kolkata",ZEE BANGLA
 http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-RX99qSDi730ZMfSDx0NAGk/ts
-#EXTINF:-1 timeshift="2" xui-id="451" tvg-id="ZEEBANGLA.in" tvg-name="ZEE BANGLA HD*" tvg-logo="https://i.postimg.cc/MG1Qbs2r/Zee-Bangla.jpg" group-title="IND | Kolkata",ZEE BANGLA HD*
-http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-Te75twFV0A9-y_qlDsEwlQ/ts
-#EXTINF:-1 xui-id="18982" tvg-id="ZeeBanglaCinema.in" tvg-name="ZEE BANGLA SONAR" tvg-logo="https://s3.aynaott.com/storage/1f25888b68626ed736acf35824905916" group-title="IND | Kolkata",ZEE BANGLA SONAR
-http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-bxfLPoKx4iLF-Dijt0fL-o/ts
-#EXTINF:-1 xui-id="453" tvg-id="COLORSBANGLA.in" tvg-name="COLORS BANGLA HD*" tvg-logo="https://i.postimg.cc/vHSfQgtm/Colors-Bangla.jpg" group-title="IND | Kolkata",COLORS BANGLA HD*
-http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-U4tR6AdO5IEaWekYBco-mI/ts
-#EXTINF:-1 xui-id="454" tvg-id="ColorsBanglaCinema.in" tvg-name="COLORS BANGLA CINEMA" tvg-logo="https://i.postimg.cc/ncwBHjGF/Color-Bangla-Cinema.jpg" group-title="IND | Kolkata",COLORS BANGLA CINEMA
-http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-YQIciX26RB0YF3CJdtKFuI/ts
-#EXTINF:-1 xui-id="94406" tvg-id="Enterr10Bangla.in" tvg-name="IN: ENTER 10 BANGLA" tvg-logo="https://i.postimg.cc/HsPXpc99/Enter-10-Bangla.png" group-title="IND | Kolkata",IN: ENTER 10 BANGLA
-http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-YaSN5PRSzGtNFdbNVGe5uU/ts
-#EXTINF:-1 xui-id="135879" tvg-id="SONYAATH.in" tvg-name="SONY AATH*" tvg-logo="https://i.postimg.cc/nhymDy5f/Sony-Aath.jpg" group-title="IND | Kolkata",SONY AATH*
-http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-R-DjnWdiiRezGb8muO1XP_paauQziDfwJASifMGqWrg/ts
-#EXTINF:-1 xui-id="7433" tvg-id="RuposhiBangla.in" tvg-name="RUPOSHI BANGLA" tvg-logo="https://i.postimg.cc/RZktHkYj/Ruposhi-bangla.png" group-title="IND | Kolkata",RUPOSHI BANGLA
-http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-W2kn76tYNOwEI9fDzsERCM/ts
-#EXTINF:-1 xui-id="2881" tvg-id="AakaashAath.in" tvg-name="AAKASH AATH" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlujCvoavxKjesmkkoiYHvTRs-0skEzrrXcsplbI3_KlV4ES7WBXIBzYY&s=10" group-title="IND | Kolkata",AAKASH AATH
-http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-UGPfSNyrn0kzXy0o1EJeZc/ts
-#EXTINF:-1 xui-id="460" tvg-id="SangeetBangla.in" tvg-name="SANGEET BANGLA" tvg-logo="https://yt3.googleusercontent.com/FGx9xqm5eU1DZXDk4ZDRQDK9fyhvZ2LR6gKXhZcJeFunvG9SwT8SB01SxbiD3GDL8MqMKxWXHQ=s900-c-k-c0x00ffffff-no-rj" group-title="IND | Kolkata",SANGEET BANGLA
-http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-XvCXjzJCyooVhfgqhJgpMM/ts
 #EXTINF:-1 xui-id="466" tvg-id="" tvg-name="DD BANGLA" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCGce1AcFJOJjRlkAQ_xHcDjP3DR5zkqfOEODy_3sCxZCZ-s5rIdKjQK7j&s=10" group-title="IND | Kolkata",DD BANGLA
 http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-eM9fmX0BKjzE5uTyd2K0cs/ts
 #EXTINF:-1 xui-id="2330" tvg-id="" tvg-name="BANGLA PLUS HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQshDlozqT2hxQaCWgBf6Fv4aXNjPXKrp9YeA&s" group-title="IND | Kolkata",BANGLA PLUS HD
@@ -418,3 +416,9 @@ http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-UBnLAvrl7xUSOiMMkerDGY/ts
 http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-dix444WHwP1FoNLNCf7T5Q/ts
 #EXTINF:-1 xui-id="41704" tvg-id="" tvg-name="BANGLA HITS" tvg-logo="http://dvltv.cc:80/images/2VTlBNlGqPROv0wHeUrRxe_QuqH5qqYJyTB-yuuaMyfh1UVl8X3UNGbJ-Hs_tsz0CD0kwFCIKeoQ5iDInLrKsEO1uXfQIiFQGfioTVJV5qvliBbspJSqwZDtsJyWDTHF.jpg" group-title="FM - Radio",BANGLA HITS
 http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-ZViCs4upW7KSzoturS6yN0/ts
+#EXTINF:-1 xui-id="408" tvg-id="" tvg-name="BD: T SPORTS" tvg-logo="https://i.postimg.cc/xdLzysDH/T-Sports.jpg" group-title="Sports",BD: T SPORTS
+http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-RQt8Jvsz2VsnZEJKOG0LV4/ts
+#EXTINF:-1 xui-id="398" tvg-id="StarSports1.in" tvg-name="IN: STAR SPORTS 1 HD*" tvg-logo="https://i.postimg.cc/R0Zcd2KY/Star-Sports-1.jpg" group-title="Sports",IN: STAR SPORTS 1 HD*
+http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-cq4_9k0l5njANwWYViCguQ/ts
+#EXTINF:-1 xui-id="404" tvg-id="SonySportsTEN1.in" tvg-name="IN: SONY SPORTS TEN 1 HD" tvg-logo="https://i.postimg.cc/jSpf7p9s/Sony-Ten-1-HD.jpg" group-title="Sports",IN: SONY SPORTS TEN 1 HD
+http://dvltv.cc:80/play/FTCfucKr7_bzG0AHj_4w-YtABNSucge7w9d65-YQ-f4/ts

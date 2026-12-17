@@ -1,31 +1,4 @@
-
 #EXTM3U
-#PLAYLIST:ALL BEST CHANNEL BDXI LIVE TV
-#
-# ╔══════════════════════════════════════════════════╗
-# ║                                                  ║
-# ║       ❤️ ALL BEST CHANNEL BDXI LIVE TV ❤️        ║
-# ║                                                  ║
-# ╚══════════════════════════════════════════════════╝
-#
-#  NAME       : BD-KB-IT
-#  VERSION    : 1.0.0
-#  UPDATED    : 2026-12-17 17:33:59 UTC
-#  CHANNELS   : 88
-#  FORMAT     : M3U8 (HLS)
-#  STATUS     : LIVE STREAMS
-#
-#  MAKE BY    : Kallyan Biswas
-#  FACEBOOK   : www.facebook.com/kallyan.biswas.29
-#
-#  TELEGRAM CHANNEL:
-#  https://t.me/iptvlinksm3u8
-#
-#  TELEGRAM GROUP:
-#  https://t.me/+3jQXyzee8EBiMjE1
-#
-# ──────────────────────────────────────────────────
-#
 #EXTINF:-1 tvg-id="ZeeBangla.in@HD" tvg-name="Zee Bangla HD (720p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_BANGLA/images/LOGO_HD/LOGO_HD_image.png" group-title="Bangla",Zee Bangla HD (720p)
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8
 #EXTINF:-1 tvg-id="StarJalsha.in@HD" tvg-name="Star Jalsha HD (720p)" tvg-logo="https://i.imgur.com/IlufzR5.png" group-title="Bangla",Star Jalsha HD (720p)
